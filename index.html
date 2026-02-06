@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Tienda Electrónica</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🔌 Tienda Electrónica</h1>
+
+<select id="filtro" onchange="filtrarCategoria()">
+    <option value="todos">Todas</option>
+    <option value="componentes">Componentes</option>
+    <option value="accesorios">Accesorios</option>
+</select>
+
+<div id="productos" class="productos"></div>
+
+<h2>🛒 Carrito</h2>
+<ul id="carrito"></ul>
+<p>Total: $<span id="total">0</span></p>
+
+<button onclick="enviarWhatsApp()">📲 Pedir por WhatsApp</button>
+
+<a href="https://link.mercadopago.com.ar/tutienda" target="_blank">
+    <button class="mp">💳 Pagar con Mercado Pago</button>
+</a>
+
+<script src="tienda.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,35 @@
+body {
+    font-family: Arial;
+    background: #f4f4f4;
+    padding: 20px;
+}
+
+.productos {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.producto {
+    background: white;
+    width: 220px;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.producto img {
+    width: 100%;
+}
+
+button {
+    background: #4CAF50;
+    color: white;
+    border: none;
+    padding: 6px;
+    cursor: pointer;
+}
+
+.mp {
+    background: #009ee3;
+}
+

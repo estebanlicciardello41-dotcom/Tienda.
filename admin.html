@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Admin</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>⚙️ Panel Administrador</h1>
+
+<input id="nombre" placeholder="Nombre">
+<input id="precio" type="number" placeholder="Precio">
+<input id="stock" type="number" placeholder="Stock">
+<input id="imagen" placeholder="URL Imagen">
+
+<select id="categoria">
+    <option value="componentes">Componentes</option>
+    <option value="accesorios">Accesorios</option>
+</select>
+
+<button onclick="agregarProducto()">Agregar</button>
+
+<ul id="lista"></ul>
+
+<script src="admin.js"></script>
+</body>
+</html>
